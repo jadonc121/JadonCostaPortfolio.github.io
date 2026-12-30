@@ -4795,6 +4795,17 @@ input, select, textarea {
 		text-align: left;
 	}
 
+/* Current work cards: push the buttons to the bottom so they line up when the text lengths differ */
+
+	#main > .posts.current-work > article {
+		display: flex;
+		flex-direction: column;
+	}
+
+	#main > .posts.current-work > article > ul.actions {
+		margin-top: auto;
+	}
+
 /* Intro title: keep "Project Portfolio" on one line (two lines total) on tablets too */
 
 	@media screen and (min-width: 737px) and (max-width: 980px) {
@@ -4805,15 +4816,16 @@ input, select, textarea {
 
 	}
 
-/* Phones: featured project titles at the same size as the smaller project cards */
+/* Featured project: same title size and upright text as the other project cards */
 
-	@media screen and (max-width: 736px) {
+	#main > .post.featured header.major h2 {
+		font-size: 1.75rem;
+		line-height: 1.3;
+		margin-bottom: 1.5rem;
+	}
 
-		#main > .post.featured header.major h2 {
-			font-size: 1.75rem;
-			line-height: 1.3;
-		}
-
+	#main > .post.featured header.major p {
+		font-style: normal;
 	}
 
 /* Card titles: first part on its own line (the template hides <br> inside headers on small screens) */
@@ -4822,12 +4834,3 @@ input, select, textarea {
 		display: block;
 	}
 
-/* Tablets: smaller featured titles so "Causal Inference:" stays on one line */
-
-	@media screen and (min-width: 737px) and (max-width: 980px) {
-
-		#main > .post.featured header.major h2 {
-			font-size: clamp(1.75rem, 6.2vw, 4rem);
-		}
-
-	}
