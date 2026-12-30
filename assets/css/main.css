@@ -4776,11 +4776,23 @@ input, select, textarea {
 		margin-top: 1.75rem;
 	}
 
-/* "In Development" label: green (4.6:1 on white, passes AA) */
+/* Status label above a card title: green (4.6:1 on white, passes AA) */
 
 	.status-label,
 	.status-label b {
 		color: #1b8739;
+	}
+
+/* "In Development" part of the label: red (5.4:1 on white, passes AA) */
+
+	.status-label .in-development {
+		color: #c0392b;
+	}
+
+/* Current work cards: left-align text (the template justifies it, which stretches the gaps between words) */
+
+	#main > .posts.current-work > article > p {
+		text-align: left;
 	}
 
 /* Intro title: keep "Project Portfolio" on one line (two lines total) on tablets too */
